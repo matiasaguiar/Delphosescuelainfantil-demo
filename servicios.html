@@ -1,0 +1,198 @@
+﻿?<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Escuela Infantil Delphos</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00A896',
+                        primaryHover: '#008577',
+                        secondary: '#FF8A00',
+                        dark: '#023047',
+                        light: '#F8F9FA',
+                        playPink: '#FF6B6B',
+                        playYellow: '#FFD93D',
+                        playBlue: '#4D96FF',
+                        playGreen: '#6BCB77',
+                        playPurple: '#9D4EDD'
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        display: ['Fredoka', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+        <style>
+        body { font-family: 'Nunito', sans-serif; color: #023047; background-color: #F8F9FA; }
+        h1, h2, h3 { font-family: 'Fredoka', sans-serif; }
+        .page-header { 
+            background: linear-gradient(135deg, rgba(77, 150, 255, 0.7), rgba(236, 72, 153, 0.7)), url('https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=1200&auto=format&fit=crop'); 
+            background-size: cover; 
+            background-position: center; 
+            background-attachment: fixed;
+        }
+        .activity-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .activity-card:hover {
+            transform: translateY(-12px) scale(1.02);
+        }
+            50% { transform: scale(1.8); filter: brightness(1.2); }
+            100% { transform: scale(1.3); }
+        }
+    </style>
+</head>
+<body class="antialiased pt-20">
+
+                                <nav id="navbar"
+        class="fixed w-full z-50 top-0 py-4 px-6 md:px-12 flex justify-between items-center text-dark bg-white/95 backdrop-blur-md shadow-sm transition-all border-b-4 border-playYellow">
+        <a href="index.html" class="flex items-center gap-3">
+            <img src="logo delphos.png" alt="Escuela Infantil Delphos"
+                class="h-16 w-auto transform hover:rotate-6 transition-transform drop-shadow-md">
+        </a>
+        <div class="hidden xl:flex items-center space-x-4 font-bold text-sm">
+            <a href="index.html" class="hover:text-playPink inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:rotate-3">Inicio</a>
+            <a href="la_escuela.html" class="hover:text-playBlue inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:-rotate-3">La Escuela</a>
+            <a href="instalaciones.html" class="hover:text-playGreen inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:rotate-3">Instalaciones</a>
+            <a href="actividades.html" class="hover:text-playPurple inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:-rotate-3">Actividades</a>
+            <a href="imagenes.html" class="hover:text-primary inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:rotate-3">Curso en Imígenes</a>
+            <a href="cuentos.html" class="hover:text-playPink inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:-rotate-3">Nuestros Cuentos</a>
+            <a href="blog.html" class="hover:text-playBlue inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:rotate-3">Blog</a>
+            <a href="empresa.html" class="hover:text-playGreen inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:-rotate-3">La Empresa</a>
+            <a href="contacto.html" class="hover:text-playPurple inline-block transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:rotate-3">Contactar</a>
+        </div>
+        <div class="hidden xl:block">
+            <a href="contacto.html"
+                class="bg-playYellow text-dark hover:bg-yellow-400 px-6 py-2.5 rounded-full font-bold shadow-lg shadow-playYellow/40 transition-transform transform hover:-translate-y-1 hover:scale-105 border-2 border-transparent hover:border-dark">
+                ¡Ven a vernos!
+            </a>
+        </div>
+        <button id="mobile-menu-btn" class="xl:hidden text-2xl text-dark"><i class="fas fa-bars"></i></button>
+    </nav>
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-40 flex flex-col justify-center items-center space-y-4 text-xl font-bold hidden opacity-0 transition-opacity duration-300">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-4xl text-playPink"><i
+                class="fas fa-times"></i></button>
+        <a href="index.html" class="hover:text-playPink">Inicio</a>
+        <a href="la_escuela.html" class="hover:text-playBlue">La Escuela</a>
+        <a href="instalaciones.html" class="hover:text-playGreen">Instalaciones</a>
+        <a href="actividades.html" class="hover:text-playPurple">Actividades</a>
+        <a href="imagenes.html" class="hover:text-primary">Curso en Imígenes</a>
+        <a href="cuentos.html" class="hover:text-playPink">Nuestros Cuentos</a>
+        <a href="blog.html" class="hover:text-playBlue">Blog</a>
+        <a href="empresa.html" class="hover:text-playGreen">La Empresa</a>
+        <a href="contacto.html" class="hover:text-playPurple">Contactar</a>
+    </div>
+
+    <!-- Header -->
+    <header class="page-header py-24 text-center text-white">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-black mb-4">Nuestros Servicios</h1>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto opacity-90">Atención integral para el desarrollo de los más pequeños.</p>
+        </div>
+    </header>
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 md:px-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Psicología -->
+                <div class="bg-light p-8 rounded-[2rem] border border-gray-100 hover:shadow-soft transition-all" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-dark mb-4">Psicología Infantil</h3>
+                    <p class="text-gray-600 mb-4">
+                        Contamos con un gabinete psicopedagógico propio para el seguimiento del desarrollo de los niños. Ofrecemos orientación a familias, evaluación temprana y pautas educativas para resolver pequeños conflictos del día a día.
+                    </p>
+                </div>
+
+                <!-- Logopedia -->
+                <div class="bg-light p-8 rounded-[2rem] border border-gray-100 hover:shadow-soft transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-comment-medical"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-dark mb-4">Logopedia</h3>
+                    <p class="text-gray-600 mb-4">
+                        Prevención, evaluación y tratamiento de posibles alteraciones en la comunicación, el lenguaje y el habla en edades tempranas. Intervenimos de forma lúdica y natural dentro del entorno escolar.
+                    </p>
+                </div>
+
+                <!-- Fisioterapia -->
+                <div class="bg-light p-8 rounded-[2rem] border border-gray-100 hover:shadow-soft transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-dark mb-4">Fisioterapia Respiratoria</h3>
+                    <p class="text-gray-600 mb-4">
+                        Servicio especializado para ayudar a los más pequeños a eliminar secreciones, mejorar la ventilación pulmonar y disminuir el absentismo escolar por bronquiolitis y catarros fuertes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Servicios Médicos y Cocina -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center bg-primary/5 p-8 md:p-12 rounded-[3rem]" data-aos="fade-up">
+                <div>
+                    <h3 class="text-3xl font-black text-dark mb-6">Cocina Propia y Certificados Médicos</h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="bg-white p-3 rounded-full text-primary shadow-sm mt-1"><i class="fas fa-utensils"></i></div>
+                            <div>
+                                <h4 class="font-bold text-xl text-dark">Alimentación Saludable</h4>
+                                <p class="text-gray-600">Disponemos de cocina propia. Los menús están revisados por nutricionistas y se adaptan a cualquier tipo de alergia o intolerancia (celiaquía, lactosa, etc.).</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-white p-3 rounded-full text-secondary shadow-sm mt-1"><i class="fas fa-file-medical"></i></div>
+                            <div>
+                                <h4 class="font-bold text-xl text-dark">Servicios Psicopedagógicos / Médicos</h4>
+                                <p class="text-gray-600">Gestión ágil de certificados y un seguimiento estrecho para garantizar el bienestar físico y emocional de cada niño en todo momento.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="h-64 md:h-full rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop" alt="Comida saludable" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#011627] text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2 text-white">
+                <img src="logo delphos.png" alt="Delphos" class="h-10 w-auto brightness-0 invert opacity-80 hover:opacity-100 transition-opacity">
+            </div>
+            <p>&copy; 2026 DELPHOS COFA S.L. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+        AOS.init({ once: true });
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.remove('hidden'); setTimeout(() => mobileMenu.classList.replace('opacity-0', 'opacity-100'), 10); document.body.style.overflow = 'hidden'; });
+        closeMenuBtn.addEventListener('click', () => { mobileMenu.classList.replace('opacity-100', 'opacity-0'); setTimeout(() => mobileMenu.classList.add('hidden'), 300); document.body.style.overflow = ''; });
+    </script>
+</body>
+</html>
+
+
+
+
+
